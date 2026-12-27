@@ -13,13 +13,11 @@ Visit the [Releases](https://github.com/Joy-of-Wine-Company/ComplianceVine-Relea
 ## Installation
 
 ### macOS
-1. Download the appropriate `.dmg` file for your processor:
-   - Apple Silicon (M1/M2): `ComplianceVine_[version]_aarch64_darwin.dmg`
-   - Intel: `ComplianceVine_[version]_x64_darwin.dmg`
+1. Download `Compliance.Vine_[version]_aarch64.dmg`. It needs a Mac with an Apple chip (M1 or later). Intel Macs are not supported.
 2. Open the `.dmg` file and drag ComplianceVine to your Applications folder
 
 ### Windows
-1. Download `ComplianceVine_[version]_x64-setup_windows.exe`
+1. Download `Compliance.Vine_[version]_x64-setup.exe`
 2. Run the installer and follow the setup wizard
 
 ## License
